@@ -25,7 +25,7 @@ happened and what to do next, and delivers a branded PDF, live dashboard and ema
 
 These are **my assumptions, not a measured study**: 45 minutes per manual report, 5 minutes
 to review a generated one. Replace them with your own team's numbers. Generating the full
-pack for 4 clients takes about **1.6543258 seconds** on a laptop.
+pack for 4 clients takes **under 2 seconds** on a laptop.
 
 ## How it works
 
